@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap');
+
+:root {
+    /* 廣泛用 */
+    --green01: #AEE0DD;
+    --green02: #7fb174;
+    --green03: #126F80;
+    --green04: #1E4620;
+    --blue01: #d1dddb;
+    --blue02: #85b8cb;
+    --blue03: #55C9EA;
+    --blue04: #1d6a96;
+    --blue05: #013B63;
+    --blue06: #283B42;
+    --red01: #EDC9E0;
+    --red02: #ED186B;
+    --red03: #AD184F;
+    --red04: #7E1331;
+
+    /* 背景 */
+}
+
+body {
+    font-family: "Klee One", cursive;
+}    
+
+/* 字體顏色 */
+.text-01{
+    color: var(--blue01);
+}
+.text-02{
+    color: var(--green01);
+}
+.text-01{
+    color: var(--red02);
+}
+
+
+
+
+/* 字體粗細 */
+.fw-100{
+    font-weight: 100;
+}
+.fw-200{
+    font-weight: 200;
+}
+.fw-300{
+    font-weight: 300;
+}
+.fw-400{
+    font-weight: 400;
+}
+.fw-500{
+    font-weight: 500;
+}
+.fw-600{
+    font-weight: 600;
+}
+.fw-700{
+    font-weight: 700;
+}
+.fw-800{
+    font-weight: 800;
+}
+.fw-900{
+    font-weight: 900;
+}
+/* 背景色 */
+.bg-01{
+    background-color: var(--red01);
+}
+.bg-02{
+    background-color: var(--green01);
+}
+.bg-03{
+    background-color: var(--blue02);
+}
+.bg-04{
+    background: linear-gradient(90deg, rgba(245, 224, 206, 0.6), rgba(216, 124, 20, 0.6));
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 20px rgba(140, 95, 180, 0.3);
+    border-radius: 15px;
+    color: var(--textcolor01);
+    }
+    /* 背景圖 */
+.bg-cover {
+    background-position: center center;
+    background-size: cover;
+}
+    /* roller 應用 */
+.roller-box-t{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-t .roller{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(55, 58, 52, 0.5);
+    transform: translateY(-100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-t:hover .roller{
+    transform: translateX(0);
+    transition: transform 1s;
+}
+
+.roller-box-b{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-b .roller{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(141, 219, 67, 0.5);
+    transform: translateY(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-b:hover .roller{
+    transform: translateX(0);
+    transition: transform 1s;
+}
+
+.roller-box-r{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-r .roller{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(55, 58, 52, 0.5);
+    transform: translateX(-100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-r:hover .roller{
+    transform: translateX(0);
+    transition: transform 1s;
+}
+
+.roller-box-l{
+    position: relative;
+    overflow: hidden;
+}
+.roller-box-l .roller{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(55, 58, 52, 0.5);
+    transform: translateX(100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.roller-box-l:hover .roller{
+    transform: translateX(0);
+    transition: transform 1s;
+}
